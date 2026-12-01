@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "translation_version": "2026.12.1.1",
+ "published_at": "2026-12-01T07:09:33Z",
+ "min_app_version": "1.0.0",
+ "language_folder": "spanish_(spain)",
+ "notes": "Actualizacion PTU 5.0.a (01-12-2026): adaptada al nuevo archivo de textos del PTU (Alpha 5.0: New Horizons).\n- Nuevos soportes de bombas izquierdo y derecho del Hercules Starlifter (30xS3 y 2xS10).\n- Nueva edicion Gold Horizon de la armadura Morozov-SH-I y pantalones Zelena con botas altas Bisbee Dust Storm.\n- Armadura Outback: ahora es armadura media, con sus estadisticas actualizadas.\n- Revisados varios contratos de Cornerstone Maintenance (cambia donde se indica la ubicacion), la firma de Adrienne Du-Buisson en los contratos de Northrock, la ficha de la LMG Derivation, la Coda (sin alcance efectivo) y los recursos recolectables de Nyx I.\n- LIVE y HOTFIX: Traduccion 0zzyt0 LIVE v4.10 (sin cambios)\n- PTU: Traduccion 0zzyt0 PTU v5.0.a",
+ "channels": {
+  "LIVE": {
+   "asset": "global_LIVE.ini",
+   "size": 12045210,
+   "sha256": "5a2a07de48595ea3dcd7cc1e4910335ce2ac3b68c14a31b550825f776ce47364",
+   "target": "data/Localization/spanish_(spain)/global.ini",
+   "game_versions": [
+    "4.10"
+   ],
+   "label": "Traduccion 0zzyt0 LIVE v4.10",
+   "extras": {
+    "splash": {
+     "asset": "splash_LIVE.png",
+     "size": 447231,
+     "sha256": "f6bf1abecbf14c0855eeb20e9707e5695eb8d8da4175280fbc809005fee6c1f5",
+     "target": "EasyAntiCheat/SplashScreen.png"
+    }
+   }
+  },
+  "PTU": {
+   "asset": "global_PTU.ini",
+   "size": 12209829,
+   "sha256": "f2a46b5b0aea22822b6f41732ae2221808a15b1dc91277400e8961dea5731fa9",
+   "target": "data/Localization/spanish_(spain)/global.ini",
+   "game_versions": [
+    "5.0"
+   ],
+   "label": "Traduccion 0zzyt0 PTU v5.0.a",
+   "extras": {
+    "splash": {
+     "asset": "splash_PTU.png",
+     "size": 402969,
+     "sha256": "6dd8b98be0775a42904d7c7daf1f65653ab6d2b67e1dffca73a80bd2c24c56c9",
+     "target": "EasyAntiCheat/SplashScreen.png"
+    }
+   }
+  },
+  "HOTFIX": {
+   "asset": "global_HOTFIX.ini",
+   "size": 12045210,
+   "sha256": "5a2a07de48595ea3dcd7cc1e4910335ce2ac3b68c14a31b550825f776ce47364",
+   "target": "data/Localization/spanish_(spain)/global.ini",
+   "game_versions": [
+    "4.10"
+   ],
+   "label": "Traduccion 0zzyt0 LIVE v4.10",
+   "extras": {
+    "splash": {
+     "asset": "splash_HOTFIX.png",
+     "size": 450989,
+     "sha256": "73ad8d194865d9f07b173bbd6d462d0f8fe35fffa9e2b11aa87cc3d369da3cc7",
+     "target": "EasyAntiCheat/SplashScreen.png"
+    }
+   }
+  }
+ }
+}
