@@ -1,7 +1,8 @@
 """Línea de versión de la traducción dentro de global.ini.
 
-Formato: Personal_Translation_Version=Traduccion 0zzyt0 <CANAL> v<X.Y>
-Ejemplos: «Traduccion 0zzyt0 PTU v5.0», «Traducción 0zzyt0 LIVE v4.10».
+Formato: Personal_Translation_Version=Traduccion 0zzyt0 <CANAL> v<X.Y>[.letra]
+Ejemplos: «Traduccion 0zzyt0 PTU v5.0», «Traducción 0zzyt0 LIVE v4.10», «Traduccion 0zzyt0 PTU v5.0.a».
+La letra final opcional (.a, .b…) marca una revisión de la traducción para la misma versión del juego.
 """
 
 from __future__ import annotations
@@ -11,7 +12,7 @@ from pathlib import Path
 
 KEY = "Personal_Translation_Version"
 _LINE_RE = re.compile(rb"(?:^|\n)Personal_Translation_Version(?:,P)?=([^\r\n]{0,200})")
-LABEL_RE = re.compile(r"^Traducci(?:o|ó)n\s+0zzyt0\s+(LIVE|HOTFIX|PTU|EPTU|TECH-PREVIEW)\s+v(\d+(?:\.\d+){1,3})\s*$",
+LABEL_RE = re.compile(r"^Traducci(?:o|ó)n\s+0zzyt0\s+(LIVE|HOTFIX|PTU|EPTU|TECH-PREVIEW)\s+v(\d+(?:\.\d+){1,3})(?:\.?([a-z]))?\s*$",
                       re.IGNORECASE)
 AUTHOR_MARK = "0zzyt0"
 
@@ -34,11 +35,13 @@ def read_label(path: Path) -> str | None:
 
 
 def parse_label(label: str | None) -> tuple[str, str] | None:
-    """«Traduccion 0zzyt0 PTU v5.0» -> ("PTU", "5.0")."""
+    """«Traduccion 0zzyt0 PTU v5.0» -> ("PTU", "5.0"); «… PTU v5.0.a» -> ("PTU", "5.0.a")."""
     if not label:
         return None
     m = LABEL_RE.match(label.strip())
-    return (m.group(1).upper(), m.group(2)) if m else None
+    if not m:
+        return None
+    return m.group(1).upper(), m.group(2) + (f".{m.group(3).lower()}" if m.group(3) else "")
 
 
 def is_ours(label: str | None) -> bool:

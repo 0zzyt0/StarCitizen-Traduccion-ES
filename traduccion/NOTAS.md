@@ -1,6 +1,7 @@
-Actualizacion PTU 5.0 (26-11-2026): adaptada al nuevo archivo de textos del PTU.
-- Nuevas recompensas de planos del tablon de misiones de Nyx (39 entradas: cargadores, armas, miras, accesorios, dispositivos de mineria y piezas de armadura).
-- Nuevas ediciones de armaduras y ropa ya con nombre y descripcion reales: Subdue, Wager, Peril, Billet, Knave, Gloom, Averse, Dragoon, Convoy, Malign, Bravo, Highlife, Cutthroat y Bonebreaker (Field Recon, FBL-8a, ADP, PAB-1, Monde, Antium, Defiance, DustUp, MacFlex, Calico, Creese, Threshold, Miasma y mas).
-- Contratos del Bounty Hunters Guild: el nombre del objetivo y su ultima ubicacion conocida ahora aparecen resaltados, como en el original.
+Actualizacion PTU 5.0.a (01-12-2026): adaptada al nuevo archivo de textos del PTU (Alpha 5.0: New Horizons).
+- Nuevos soportes de bombas izquierdo y derecho del Hercules Starlifter (30xS3 y 2xS10).
+- Nueva edicion Gold Horizon de la armadura Morozov-SH-I y pantalones Zelena con botas altas Bisbee Dust Storm.
+- Armadura Outback: ahora es armadura media, con sus estadisticas actualizadas.
+- Revisados varios contratos de Cornerstone Maintenance (cambia donde se indica la ubicacion), la firma de Adrienne Du-Buisson en los contratos de Northrock, la ficha de la LMG Derivation, la Coda (sin alcance efectivo) y los recursos recolectables de Nyx I.
 - LIVE y HOTFIX: Traduccion 0zzyt0 LIVE v4.10 (sin cambios)
-- PTU: Traduccion 0zzyt0 PTU v5.0
+- PTU: Traduccion 0zzyt0 PTU v5.0.a

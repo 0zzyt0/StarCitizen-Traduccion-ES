@@ -36,7 +36,7 @@ TOKEN_RE = re.compile(r"~\w+\([^)]*\)|<[^<>\s][^<>]*>|%(?:ls|s|d|i|u|f|S|\.\d+f)
 GAMEVER_RE = re.compile(r"^(\*|\d{1,4}(\.\d{1,6}){0,3})$")
 KEY_RE = re.compile(r"^[^\s=]+$")
 LABEL_KEY = "Personal_Translation_Version"
-LABEL_RE = re.compile(r"^Traducci(?:o|ó)n\s+0zzyt0\s+(LIVE|HOTFIX|PTU|EPTU|TECH-PREVIEW)\s+v(\d+(?:\.\d+){1,3})\s*$",
+LABEL_RE = re.compile(r"^Traducci(?:o|ó)n\s+0zzyt0\s+(LIVE|HOTFIX|PTU|EPTU|TECH-PREVIEW)\s+v(\d+(?:\.\d+){1,3})(?:\.?([a-z]))?\s*$",
                       re.IGNORECASE)
 # Archivos extra opcionales por canal: nombre en traduccion/<CANAL>/ -> id en extra_targets
 EXTRA_SOURCES = {"splash": "SplashScreen.png"}
@@ -190,7 +190,8 @@ def validate(root: Path, config: dict, referencia: Path | None, rep: Report) -> 
             if lm.group(1).upper() != ch:
                 rep.error(f"{label}: la línea {LABEL_KEY} dice canal {lm.group(1).upper()} pero el archivo está "
                           f"en la carpeta {ch}.", label)
-            rep.note(f"{ch}: {ver_line.strip()} (versión del juego {lm.group(2)})")
+            rep.note(f"{ch}: {ver_line.strip()} (versión del juego {lm.group(2)}"
+                     + (f", revisión {lm.group(3).lower()})" if lm.group(3) else ")"))
             declared = compat_decl.get(ch)
             if isinstance(declared, list) and declared and lm.group(2) not in declared:
                 rep.warn(f"{ch}: compatibilidad.json dice {declared} pero la línea dice v{lm.group(2)}; "

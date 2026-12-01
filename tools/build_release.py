@@ -33,7 +33,7 @@ PU_VERSION_RE = re.compile(rb"^Frontend_PU_Version(?:,P)?=[^\r\n]*?(\d+)\.(\d+)"
 
 
 LABEL_LINE_RE = re.compile(rb"(?:^|\n)Personal_Translation_Version(?:,P)?=([^\r\n]{0,200})")
-LABEL_RE = re.compile(r"^Traducci(?:o|ó)n\s+0zzyt0\s+(LIVE|HOTFIX|PTU|EPTU|TECH-PREVIEW)\s+v(\d+(?:\.\d+){1,3})\s*$",
+LABEL_RE = re.compile(r"^Traducci(?:o|ó)n\s+0zzyt0\s+(LIVE|HOTFIX|PTU|EPTU|TECH-PREVIEW)\s+v(\d+(?:\.\d+){1,3})(?:\.?([a-z]))?\s*$",
                       re.IGNORECASE)
 
 
