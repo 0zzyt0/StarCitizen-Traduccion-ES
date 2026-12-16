@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "translation_version": "2026.12.16.1",
+ "published_at": "2026-12-16T11:47:16Z",
+ "min_app_version": "1.0.0",
+ "language_folder": "spanish_(spain)",
+ "notes": "Actualizacion PTU 5.0.b (16-12-2026): adaptada al nuevo archivo de textos del PTU (Alpha 5.0: New Horizons).\n- Nuevos vehiculos: MISC RAPTOR (limpieza) y MISC PELICAN (carga ligera), Anvil HM6 Auxilia, Greycat MFC y la nueva plataforma modular Argo MPUV con sus modulos 1C, 1P y 1T.\n- Nuevos diseños para la serie HM6 (Arbor Camo, Firefront, Stonefall, Jade Storm) y la serie MXC (Steelheart, Goldstrike, Backwoods Camo, Purslane); fabricadores RediMake \"HM6\" y \"MXC\".\n- Nuevo contrato de Hockrow: herramientas robadas de Teach's Ship Shop (Levski).\n- Nuevas opciones de la telemetria del juego (frase de acceso), grupo de armas 0 y opciones para eliminar objetos inutilizados.\n- Nuevas variantes de color de ropa (Code Blue Apparel, R6 Pro, Alejo Brothers, Habidash, DMC y otras).\n- Actualizadas la guia de recolectables, el compendio minero y la descripcion de Nyx I; recompensas de planos de Nyx, entregas de datos en montacargas y ediciones de camuflaje digital.\n- LIVE y HOTFIX: Traduccion 0zzyt0 LIVE v4.10 (sin cambios)\n- PTU: Traduccion 0zzyt0 PTU v5.0.b",
+ "channels": {
+  "LIVE": {
+   "asset": "global_LIVE.ini",
+   "size": 12045210,
+   "sha256": "5a2a07de48595ea3dcd7cc1e4910335ce2ac3b68c14a31b550825f776ce47364",
+   "target": "data/Localization/spanish_(spain)/global.ini",
+   "game_versions": [
+    "4.10"
+   ],
+   "label": "Traduccion 0zzyt0 LIVE v4.10",
+   "extras": {
+    "splash": {
+     "asset": "splash_LIVE.png",
+     "size": 447231,
+     "sha256": "f6bf1abecbf14c0855eeb20e9707e5695eb8d8da4175280fbc809005fee6c1f5",
+     "target": "EasyAntiCheat/SplashScreen.png"
+    }
+   }
+  },
+  "PTU": {
+   "asset": "global_PTU.ini",
+   "size": 12248312,
+   "sha256": "d081ddaaec6a736893b1527636ca99b2135761a57558a560c3500ed8ccd7f6ee",
+   "target": "data/Localization/spanish_(spain)/global.ini",
+   "game_versions": [
+    "5.0"
+   ],
+   "label": "Traduccion 0zzyt0 PTU v5.0.b",
+   "extras": {
+    "splash": {
+     "asset": "splash_PTU.png",
+     "size": 402969,
+     "sha256": "6dd8b98be0775a42904d7c7daf1f65653ab6d2b67e1dffca73a80bd2c24c56c9",
+     "target": "EasyAntiCheat/SplashScreen.png"
+    }
+   }
+  },
+  "HOTFIX": {
+   "asset": "global_HOTFIX.ini",
+   "size": 12045210,
+   "sha256": "5a2a07de48595ea3dcd7cc1e4910335ce2ac3b68c14a31b550825f776ce47364",
+   "target": "data/Localization/spanish_(spain)/global.ini",
+   "game_versions": [
+    "4.10"
+   ],
+   "label": "Traduccion 0zzyt0 LIVE v4.10",
+   "extras": {
+    "splash": {
+     "asset": "splash_HOTFIX.png",
+     "size": 450989,
+     "sha256": "73ad8d194865d9f07b173bbd6d462d0f8fe35fffa9e2b11aa87cc3d369da3cc7",
+     "target": "EasyAntiCheat/SplashScreen.png"
+    }
+   }
+  }
+ }
+}
