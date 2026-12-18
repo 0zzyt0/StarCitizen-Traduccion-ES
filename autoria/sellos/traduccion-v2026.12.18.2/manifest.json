@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "translation_version": "2026.12.18.2",
+ "published_at": "2026-12-18T17:46:08Z",
+ "min_app_version": "1.0.0",
+ "language_folder": "spanish_(spain)",
+ "notes": "Actualizacion LIVE 5.0 (18-12-2026): traduccion de la version 5.0 Nuevos Horizontes para el universo persistente.\n- LIVE pasa a la traduccion de la 5.0 (la misma que la Release Candidate del PTU 5.0.c): naves MISC RAPTOR y PELICAN, Anvil HM6 Auxilia, Greycat MFC, Argo MPUV modular, contenido de Nyx y Levski, nuevas armaduras, ropa, diseños y contratos.\n- Recompensas de reputacion con el nuevo formato tambien en LIVE.\n- Si tu LIVE todavia esta en la 4.10, el gestor mantiene la traduccion anterior y actualiza solo cuando el juego pase a la 5.0.\n- LIVE y HOTFIX: Traduccion 0zzyt0 LIVE v5.0\n- PTU: Traduccion 0zzyt0 PTU v5.0.c (sin cambios)",
+ "channels": {
+  "LIVE": {
+   "asset": "global_LIVE.ini",
+   "size": 12248315,
+   "sha256": "b2ba355906c8dbf760bb41729d07c03e2c4a794cc6e3436392af1c31954be7c7",
+   "target": "data/Localization/spanish_(spain)/global.ini",
+   "game_versions": [
+    "5.0"
+   ],
+   "label": "Traduccion 0zzyt0 LIVE v5.0",
+   "extras": {
+    "splash": {
+     "asset": "splash_LIVE.png",
+     "size": 447231,
+     "sha256": "f6bf1abecbf14c0855eeb20e9707e5695eb8d8da4175280fbc809005fee6c1f5",
+     "target": "EasyAntiCheat/SplashScreen.png"
+    }
+   }
+  },
+  "PTU": {
+   "asset": "global_PTU.ini",
+   "size": 12248314,
+   "sha256": "e1f24f7fa00c992bc2da77ffe96220cedd8168a8c4eb14c28817f982f7cc7043",
+   "target": "data/Localization/spanish_(spain)/global.ini",
+   "game_versions": [
+    "5.0"
+   ],
+   "label": "Traduccion 0zzyt0 PTU v5.0.c",
+   "extras": {
+    "splash": {
+     "asset": "splash_PTU.png",
+     "size": 402969,
+     "sha256": "6dd8b98be0775a42904d7c7daf1f65653ab6d2b67e1dffca73a80bd2c24c56c9",
+     "target": "EasyAntiCheat/SplashScreen.png"
+    }
+   }
+  },
+  "HOTFIX": {
+   "asset": "global_HOTFIX.ini",
+   "size": 12248315,
+   "sha256": "b2ba355906c8dbf760bb41729d07c03e2c4a794cc6e3436392af1c31954be7c7",
+   "target": "data/Localization/spanish_(spain)/global.ini",
+   "game_versions": [
+    "5.0"
+   ],
+   "label": "Traduccion 0zzyt0 LIVE v5.0",
+   "extras": {
+    "splash": {
+     "asset": "splash_HOTFIX.png",
+     "size": 450989,
+     "sha256": "73ad8d194865d9f07b173bbd6d462d0f8fe35fffa9e2b11aa87cc3d369da3cc7",
+     "target": "EasyAntiCheat/SplashScreen.png"
+    }
+   }
+  }
+ }
+}
