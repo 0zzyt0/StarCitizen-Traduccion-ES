@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "translation_version": "2026.12.18.3",
+ "published_at": "2026-12-18T18:04:38Z",
+ "min_app_version": "1.0.0",
+ "language_folder": "spanish_(spain)",
+ "notes": "Actualizacion PTU 5.0.d y LIVE 5.0 (18-12-2026): adaptadas al nuevo archivo de textos del PTU 5.0.\n- Nueva nave Origin M60 (caza ligero de la serie M) con sus diseños Agent Noir, Blueshift, Sunblur y Vireo Camo.\n- Nueva torreta de seguridad MT8-GL y nueva clase de vehiculo Limpieza.\n- LIVE y HOTFIX: Traduccion 0zzyt0 LIVE v5.0 (con los textos nuevos)\n- PTU: Traduccion 0zzyt0 PTU v5.0.d",
+ "channels": {
+  "LIVE": {
+   "asset": "global_LIVE.ini",
+   "size": 12250020,
+   "sha256": "a3707afb263cf98ee53b9d4d407ca6236761b716174cbb0a511915276e840a23",
+   "target": "data/Localization/spanish_(spain)/global.ini",
+   "game_versions": [
+    "5.0"
+   ],
+   "label": "Traduccion 0zzyt0 LIVE v5.0",
+   "extras": {
+    "splash": {
+     "asset": "splash_LIVE.png",
+     "size": 447231,
+     "sha256": "f6bf1abecbf14c0855eeb20e9707e5695eb8d8da4175280fbc809005fee6c1f5",
+     "target": "EasyAntiCheat/SplashScreen.png"
+    }
+   }
+  },
+  "PTU": {
+   "asset": "global_PTU.ini",
+   "size": 12250019,
+   "sha256": "8785e91a84f6733f7c90668b9447d87d4b70963df7abc04cd41b84096cbc8b9f",
+   "target": "data/Localization/spanish_(spain)/global.ini",
+   "game_versions": [
+    "5.0"
+   ],
+   "label": "Traduccion 0zzyt0 PTU v5.0.d",
+   "extras": {
+    "splash": {
+     "asset": "splash_PTU.png",
+     "size": 402969,
+     "sha256": "6dd8b98be0775a42904d7c7daf1f65653ab6d2b67e1dffca73a80bd2c24c56c9",
+     "target": "EasyAntiCheat/SplashScreen.png"
+    }
+   }
+  },
+  "HOTFIX": {
+   "asset": "global_HOTFIX.ini",
+   "size": 12250020,
+   "sha256": "a3707afb263cf98ee53b9d4d407ca6236761b716174cbb0a511915276e840a23",
+   "target": "data/Localization/spanish_(spain)/global.ini",
+   "game_versions": [
+    "5.0"
+   ],
+   "label": "Traduccion 0zzyt0 LIVE v5.0",
+   "extras": {
+    "splash": {
+     "asset": "splash_HOTFIX.png",
+     "size": 450989,
+     "sha256": "73ad8d194865d9f07b173bbd6d462d0f8fe35fffa9e2b11aa87cc3d369da3cc7",
+     "target": "EasyAntiCheat/SplashScreen.png"
+    }
+   }
+  }
+ }
+}
