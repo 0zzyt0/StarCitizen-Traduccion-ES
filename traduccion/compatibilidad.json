@@ -1,7 +1,7 @@
 {
   "_comentario": "Versiones del juego CONFIRMADAS por el mantenedor antes de cada publicación (Mayor.Menor; '4.10' acepta 4.10.x). 'auto' solo es un respaldo: lee Frontend_PU_Version, que CIG no siempre actualiza.",
   "LIVE": [
-    "4.10"
+    "5.0"
   ],
   "PTU": [
     "5.0"
