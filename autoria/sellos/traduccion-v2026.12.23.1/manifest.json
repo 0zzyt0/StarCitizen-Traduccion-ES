@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "translation_version": "2026.12.23.1",
+ "published_at": "2026-12-23T18:34:05Z",
+ "min_app_version": "1.0.0",
+ "language_folder": "spanish_(spain)",
+ "notes": "Actualizacion LIVE 5.0 (23-12-2026): datos de juego añadidos a los textos.\n- Naves, armas y componentes: estadisticas al principio de la descripcion (velocidad, escudos, daño, consumo, firmas...).\n- Contratos: dificultad, hostiles, enfriamiento, planos y reputacion; ruta en los titulos de transporte.\n- Minerales y mercancias: donde se encuentran y que se fabrica con ellos. Compendio minero ampliado.\n- Completadas las descripciones de varios escudos y refrigeradores. Reputaciones actualizadas.\n- LIVE y HOTFIX: Traduccion 0zzyt0 LIVE v5.0 (misma version, con los textos nuevos)\n- PTU: sin cambios (Traduccion 0zzyt0 PTU v5.0.d)",
+ "channels": {
+  "LIVE": {
+   "asset": "global_LIVE.ini",
+   "size": 13191677,
+   "sha256": "2f2564793ccc4eb6806d53aaa502abe34f431466900cb3f5d8afbacc9b7da0f1",
+   "target": "data/Localization/spanish_(spain)/global.ini",
+   "game_versions": [
+    "5.0"
+   ],
+   "label": "Traduccion 0zzyt0 LIVE v5.0",
+   "extras": {
+    "splash": {
+     "asset": "splash_LIVE.png",
+     "size": 447231,
+     "sha256": "f6bf1abecbf14c0855eeb20e9707e5695eb8d8da4175280fbc809005fee6c1f5",
+     "target": "EasyAntiCheat/SplashScreen.png"
+    }
+   }
+  },
+  "PTU": {
+   "asset": "global_PTU.ini",
+   "size": 12250019,
+   "sha256": "8785e91a84f6733f7c90668b9447d87d4b70963df7abc04cd41b84096cbc8b9f",
+   "target": "data/Localization/spanish_(spain)/global.ini",
+   "game_versions": [
+    "5.0"
+   ],
+   "label": "Traduccion 0zzyt0 PTU v5.0.d",
+   "extras": {
+    "splash": {
+     "asset": "splash_PTU.png",
+     "size": 402969,
+     "sha256": "6dd8b98be0775a42904d7c7daf1f65653ab6d2b67e1dffca73a80bd2c24c56c9",
+     "target": "EasyAntiCheat/SplashScreen.png"
+    }
+   }
+  },
+  "HOTFIX": {
+   "asset": "global_HOTFIX.ini",
+   "size": 13191677,
+   "sha256": "2f2564793ccc4eb6806d53aaa502abe34f431466900cb3f5d8afbacc9b7da0f1",
+   "target": "data/Localization/spanish_(spain)/global.ini",
+   "game_versions": [
+    "5.0"
+   ],
+   "label": "Traduccion 0zzyt0 LIVE v5.0",
+   "extras": {
+    "splash": {
+     "asset": "splash_HOTFIX.png",
+     "size": 450989,
+     "sha256": "73ad8d194865d9f07b173bbd6d462d0f8fe35fffa9e2b11aa87cc3d369da3cc7",
+     "target": "EasyAntiCheat/SplashScreen.png"
+    }
+   }
+  }
+ }
+}
